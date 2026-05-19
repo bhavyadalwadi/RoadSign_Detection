@@ -1,0 +1,47 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "roadsign_project.m",
+      "file_type": "code",
+      "source_file": "RoadSignDetection/roadsign_project.m",
+      "source_location": "L1",
+      "id": "roadsigndetection_roadsign_project_m",
+      "community": 1,
+      "norm_label": "roadsign_project.m"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "readme_md",
+      "community": 0,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "RoadSign_Detection",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "roadsign_detection_readme_roadsign_detection",
+      "community": 0,
+      "norm_label": "roadsign_detection"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "readme_md",
+      "target": "roadsign_detection_readme_roadsign_detection",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}

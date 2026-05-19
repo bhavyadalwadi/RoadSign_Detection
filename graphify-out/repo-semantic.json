@@ -1,0 +1,60 @@
+{
+  "repo": "RoadSign_Detection",
+  "title": "RoadSign_Detection",
+  "purpose": "MATLAB computer-vision coursework project that detects road signs in images using mean-shift clustering, color-region extraction, and heuristic filtering.",
+  "domains": [
+    "computer vision",
+    "education"
+  ],
+  "tech_stack": [
+    "MATLAB"
+  ],
+  "features": [
+    "Batch image-processing pipeline that loops through road-sign images from an input directory",
+    "Mean-shift clustering step to simplify image regions before detection",
+    "Color-based candidate extraction for red and blue sign-like regions",
+    "Heuristic filtering using area, aspect ratio, solidity, and channel standard deviation",
+    "Bounding-box rendering and output image export for detected candidate signs"
+  ],
+  "pending_state": "unknown",
+  "pending_items": [],
+  "status_confidence": "medium",
+  "main_modules": [
+    "RoadSignDetection"
+  ],
+  "key_flows": [
+    "graphify-out/GRAPH_REPORT.md"
+  ],
+  "known_outputs": [
+    "graphify-out/graph.json",
+    "graphify-out/graph.html",
+    "graphify-out/GRAPH_REPORT.md"
+  ],
+  "current_work_guess": "No explicit roadmap is documented; the repo reads like a completed vision assignment with the MATLAB detection script as the core artifact.",
+  "likely_entrypoints": [
+    "RoadSignDetection/roadsign_project.m",
+    "RoadSignDetection/MeanShift.m"
+  ],
+  "notable_docs": [
+    "README.md",
+    "RoadSignDetection/roadsign_project.m",
+    "graphify-out/GRAPH_REPORT.md"
+  ],
+  "graph_stats": "3 nodes \u00b7 1 edges \u00b7 2 communities (1 shown, 1 thin omitted)",
+  "god_nodes": [
+    "RoadSign_Detection"
+  ],
+  "llm_start_here": [
+    "README.md",
+    "RoadSignDetection/roadsign_project.m",
+    "graphify-out/GRAPH_REPORT.md"
+  ],
+  "suggested_next_steps": [
+    "Add example input and output screenshots to README",
+    "Document how to set input/output paths before running the MATLAB script"
+  ],
+  "evidence_files": [
+    "RoadSignDetection/roadsign_project.m",
+    "graphify-out/GRAPH_REPORT.md"
+  ]
+}
